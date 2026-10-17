@@ -31,7 +31,7 @@ function getFloorText(floorValue) {
   switch(floorValue) {
     case 'daegu': return '대구점';
     case 'busan': return '부산점';
-    case 'gumi': return '구미점';
+    case 'ulsan': return '울산점';
     default: return floorValue;
   }
 }
@@ -40,7 +40,7 @@ function getFloorFullName(floorValue) {
   switch(floorValue) {
     case 'daegu': return '대구점';
     case 'busan': return '부산점';
-    case 'gumi': return '구미점';
+    case 'ulsan': return '울산점';
     default: return floorValue;
   }
 }
@@ -49,7 +49,7 @@ function getFloorColor(floorValue) {
   switch(floorValue) {
     case 'daegu': return '#64c8ff';
     case 'busan': return '#ff8fbd';
-    case 'gumi': return '#7be0a0';
+    case 'ulsan': return '#7be0a0';
     default: return '#999';
   }
 }
