@@ -1,4 +1,4 @@
-const BRANCHES = { busan: '부산점', daegu: '대구점', ulsan: '울산점' };
+const BRANCHES = { busan: '부산점', daegu: '대구점', ulsan: '창원점' };
 const PAGE_SIZE = 4;
 let assetPromise;
 
