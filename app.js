@@ -190,6 +190,16 @@ const changeTableSelect = document.getElementById('changeTableSelect');
 const changeTableBtn = document.getElementById('changeTableBtn');
 const currentTableDisplay = document.getElementById('currentTableDisplay');
 const floorSelect = document.getElementById('floor');
+// 부산점: PIN 안내 문구 표시
+function applyBranchLoginFields() {
+  const isBusan = floorSelect && floorSelect.value === 'busan';
+  const pinHint = document.getElementById('busanPinHint');
+  if(pinHint) pinHint.style.display = isBusan ? 'block' : 'none';
+}
+if(floorSelect) {
+  floorSelect.addEventListener('change', applyBranchLoginFields);
+  applyBranchLoginFields();
+}
 const tableNumberSelect = document.getElementById('tableNumberSelect');
 
 
@@ -459,7 +469,7 @@ enterBtn.addEventListener('click', async () => {
   tableNumber = isStaff ? null : (parseInt(tableVal) || null);
   if(!floor) { alert('지점을 선택해 주세요'); return; }
   if(!nickname || !gender) { alert('닉네임과 성별을 입력해 주세요'); return; }
-  if(!tableNumber && !isStaff) { alert('테이블 번호를 선택해 주세요'); return; }
+  // 테이블 번호 입력칸 없음 → 테이블 없이 입장
 
   // PIN 검증 (스탭 제외)
   if(!isStaff) {
