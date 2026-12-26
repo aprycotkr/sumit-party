@@ -31,7 +31,7 @@ function getFloorText(floorValue) {
   switch(floorValue) {
     case 'daegu': return '대구점';
     case 'busan': return '부산점';
-    case 'ulsan': return '창원점';
+    case 'ulsan': return '경주점';
     default: return floorValue;
   }
 }
@@ -40,7 +40,7 @@ function getFloorFullName(floorValue) {
   switch(floorValue) {
     case 'daegu': return '대구점';
     case 'busan': return '부산점';
-    case 'ulsan': return '창원점';
+    case 'ulsan': return '경주점';
     default: return floorValue;
   }
 }
